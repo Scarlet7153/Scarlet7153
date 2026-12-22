@@ -27,10 +27,9 @@
       @keyframes stkFlip {
         0%, 4%   { opacity: 0; transform: scaleX(0.05) scaleY(0.92); }
         11%      { opacity: 1; transform: scaleX(1.04) scaleY(1); }
-        15%, 82% { opacity: 1; transform: scaleX(1) scaleY(1); }
-        90%, 100%{ opacity: 0; transform: scaleX(0.05) scaleY(0.92); }
+        15%, 100%{ opacity: 1; transform: scaleX(1) scaleY(1); }
       }
-      .stk-tile { animation: stkFlip 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
+      .stk-tile { animation: stkFlip 12s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
     }
   
     @media (prefers-reduced-motion: reduce) {

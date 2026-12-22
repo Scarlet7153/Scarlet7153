@@ -23,17 +23,15 @@
     @media (prefers-reduced-motion: no-preference) {
       @keyframes lnkPop {
         0%, 4%   { opacity: 0; transform: scale(0.5); }
-        14%, 82% { opacity: 1; transform: scale(1); }
-        90%, 100%{ opacity: 0; transform: scale(0.5); }
+        14%, 100%{ opacity: 1; transform: scale(1); }
       }
       @keyframes lnkBody {
         0%, 4%   { opacity: 0; transform: translateX(-6px); }
-        14%, 82% { opacity: 1; transform: translateX(0); }
-        90%, 100%{ opacity: 0; transform: translateX(-6px); }
+        14%, 100%{ opacity: 1; transform: translateX(0); }
       }
-      .lnk-sq { animation: lnkPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
-      .lnk-tile { animation: lnkPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
-      .lnk-txt { animation: lnkBody 12s ease-out infinite both; }
+      .lnk-sq { animation: lnkPop 12s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
+      .lnk-tile { animation: lnkPop 12s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
+      .lnk-txt { animation: lnkBody 12s ease-out 1 both; }
     }
   
     @media (prefers-reduced-motion: reduce) {

@@ -30,34 +30,28 @@
       @keyframes hdrAvPop {
         0%, 3%   { opacity: 0; transform: scale(0.35); }
         11%      { opacity: 1; transform: scale(1.06); }
-        16%, 82% { opacity: 1; transform: scale(1); }
-        90%, 100%{ opacity: 0; transform: scale(0.35); }
+        16%, 100%{ opacity: 1; transform: scale(1); }
       }
       @keyframes hdrAvEmpty {
         0%, 3%   { opacity: 0; }
-        12%, 82% { opacity: 0.72; }
-        90%, 100%{ opacity: 0; }
+        12%, 100%{ opacity: 0.72; }
       }
       @keyframes hdrBgLv1 {
         0%, 16%  { fill: #5A0D12; opacity: 0.9; }
-        24%, 82% { fill: #24100F; opacity: 0.75; }
-        90%, 100%{ fill: #5A0D12; opacity: 0.9; }
+        24%, 100%{ fill: #24100F; opacity: 0.75; }
       }
       @keyframes hdrBgLv2 {
         0%, 16%  { fill: #9A1218; opacity: 0.95; }
-        24%, 82% { fill: #24100F; opacity: 0.75; }
-        90%, 100%{ fill: #9A1218; opacity: 0.95; }
+        24%, 100%{ fill: #24100F; opacity: 0.75; }
       }
       @keyframes hdrBgLv3 {
         0%, 16%  { fill: #E1141A; opacity: 0.95; }
-        24%, 82% { fill: #24100F; opacity: 0.75; }
-        90%, 100%{ fill: #E1141A; opacity: 0.95; }
+        24%, 100%{ fill: #24100F; opacity: 0.75; }
       }
       @keyframes hdrNameLit {
         0%, 10%  { fill: #5A0D12; opacity: 0.65; transform: scale(0.86); }
         18%      { fill: #FF5A5E; opacity: 1; transform: scale(1.1); }
-        23%, 82% { fill: #FF5A5E; opacity: 1; transform: scale(1); }
-        90%, 100%{ fill: #5A0D12; opacity: 0.65; transform: scale(0.86); }
+        23%, 100%{ fill: #FF5A5E; opacity: 1; transform: scale(1); }
       }
       @keyframes hdrSweep {
         0%, 26%  { opacity: 0; transform: translateX(-220px); }
@@ -65,12 +59,12 @@
         45%      { opacity: 0.55; }
         48%, 100%{ opacity: 0; transform: translateX(988px); }
       }
-      .av-sq { animation: hdrAvPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
-      .av-empty { animation: hdrAvEmpty 12s ease-in-out infinite both; }
-      .bg-lv1 { animation: hdrBgLv1 12s ease-in-out infinite both; }
-      .bg-lv2 { animation: hdrBgLv2 12s ease-in-out infinite both; }
-      .bg-lv3 { animation: hdrBgLv3 12s ease-in-out infinite both; }
-      .name-sq { animation: hdrNameLit 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
+      .av-sq { animation: hdrAvPop 12s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
+      .av-empty { animation: hdrAvEmpty 12s ease-in-out 1 both; }
+      .bg-lv1 { animation: hdrBgLv1 12s ease-in-out 1 both; }
+      .bg-lv2 { animation: hdrBgLv2 12s ease-in-out 1 both; }
+      .bg-lv3 { animation: hdrBgLv3 12s ease-in-out 1 both; }
+      .name-sq { animation: hdrNameLit 12s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
       .sweep-band { animation: hdrSweep 12s ease-in-out infinite both; }
     }
   

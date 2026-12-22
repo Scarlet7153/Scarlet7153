@@ -23,16 +23,14 @@
     @media (prefers-reduced-motion: no-preference) {
       @keyframes prjSq {
         0%, 4%   { opacity: 0; transform: scale(0.3); }
-        14%, 82% { opacity: 1; transform: scale(1); }
-        90%, 100%{ opacity: 0; transform: scale(0.3); }
+        14%, 100%{ opacity: 1; transform: scale(1); }
       }
       @keyframes prjFade {
         0%, 4%   { opacity: 0; transform: translateY(6px); }
-        14%, 82% { opacity: 1; transform: translateY(0); }
-        90%, 100%{ opacity: 0; transform: translateY(6px); }
+        14%, 100%{ opacity: 1; transform: translateY(0); }
       }
-      .prj-sq { animation: prjSq 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
-      .prj-pop { animation: prjFade 12s ease-out infinite both; }
+      .prj-sq { animation: prjSq 12s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
+      .prj-pop { animation: prjFade 12s ease-out 1 both; }
     }
   
     @media (prefers-reduced-motion: reduce) {
@@ -48,25 +46,31 @@
       <g transform="translate(32, 26) scale(0.8333)"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" fill="none" stroke="#FF5A5E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" fill="none" stroke="#FF5A5E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
       <text x="62" y="42" font-size="19" font-weight="700" fill="#FBF3EC">Grocery-Shopping-App</text>
       <text x="598" y="42" text-anchor="end" font-size="16" font-weight="400" fill="#A98F8B">↗</text>
-      <text x="32" y="92" font-size="14" font-weight="400" fill="#A98F8B">Full-stack grocery shopping platform with Flutter mobile app</text><text x="32" y="116" font-size="14" font-weight="400" fill="#A98F8B">and Java backend.</text>
+      <text x="32" y="90" font-size="17" font-weight="400" fill="#A98F8B">Full-stack grocery shopping platform with Flutter</text><text x="32" y="116" font-size="17" font-weight="400" fill="#A98F8B">mobile app and Java backend.</text>
       <rect x="32" y="164" width="12" height="12" rx="3" fill="#00B4AB"/>
       <text x="52" y="175" font-size="13" font-weight="400" fill="#FBF3EC">Dart</text>
     </g>
     <rect class="prj-sq" style="animation-delay:0.00s" x="496" y="31" width="11" height="11" rx="2.5" fill="#5A0D12"/><rect class="prj-sq" style="animation-delay:0.08s" x="511" y="31" width="11" height="11" rx="2.5" fill="#9A1218"/><rect class="prj-sq" style="animation-delay:0.16s" x="526" y="31" width="11" height="11" rx="2.5" fill="#E1141A"/><rect class="prj-sq" style="animation-delay:0.24s" x="541" y="31" width="11" height="11" rx="2.5" fill="#FF5A5E"/><rect class="prj-sq" style="animation-delay:0.32s" x="556" y="31" width="11" height="11" rx="2.5" fill="#FF5A5E"/>
     
-      <g class="prj-pop" style="animation-delay:0.08s" transform="translate(532, 158)">
-        <rect width="66" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="33" y="16" text-anchor="middle" font-size="11.5" font-weight="400" fill="#A98F8B">Mobile</text>
+      <g transform="translate(532, 158)">
+        <g class="prj-pop" style="animation-delay:0.08s">
+          <rect width="66" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+          <text x="33" y="16" text-anchor="middle" font-size="11.5" font-weight="400" fill="#A98F8B">Mobile</text>
+        </g>
       </g>
     
-      <g class="prj-pop" style="animation-delay:0.16s" transform="translate(472, 158)">
-        <rect width="52" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="26" y="16" text-anchor="middle" font-size="11.5" font-weight="400" fill="#A98F8B">Java</text>
+      <g transform="translate(472, 158)">
+        <g class="prj-pop" style="animation-delay:0.16s">
+          <rect width="52" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+          <text x="26" y="16" text-anchor="middle" font-size="11.5" font-weight="400" fill="#A98F8B">Java</text>
+        </g>
       </g>
     
-      <g class="prj-pop" style="animation-delay:0.24s" transform="translate(391, 158)">
-        <rect width="73" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="36.5" y="16" text-anchor="middle" font-size="11.5" font-weight="400" fill="#A98F8B">Flutter</text>
+      <g transform="translate(391, 158)">
+        <g class="prj-pop" style="animation-delay:0.24s">
+          <rect width="73" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+          <text x="36.5" y="16" text-anchor="middle" font-size="11.5" font-weight="400" fill="#A98F8B">Flutter</text>
+        </g>
       </g>
     
   

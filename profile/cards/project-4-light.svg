@@ -23,16 +23,14 @@
     @media (prefers-reduced-motion: no-preference) {
       @keyframes prjSq {
         0%, 4%   { opacity: 0; transform: scale(0.3); }
-        14%, 82% { opacity: 1; transform: scale(1); }
-        90%, 100%{ opacity: 0; transform: scale(0.3); }
+        14%, 100%{ opacity: 1; transform: scale(1); }
       }
       @keyframes prjFade {
         0%, 4%   { opacity: 0; transform: translateY(6px); }
-        14%, 82% { opacity: 1; transform: translateY(0); }
-        90%, 100%{ opacity: 0; transform: translateY(6px); }
+        14%, 100%{ opacity: 1; transform: translateY(0); }
       }
-      .prj-sq { animation: prjSq 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
-      .prj-pop { animation: prjFade 12s ease-out infinite both; }
+      .prj-sq { animation: prjSq 12s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
+      .prj-pop { animation: prjFade 12s ease-out 1 both; }
     }
   
     @media (prefers-reduced-motion: reduce) {
@@ -48,25 +46,31 @@
       <g transform="translate(32, 26) scale(0.8333)"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" fill="none" stroke="#9A0B10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" fill="none" stroke="#9A0B10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
       <text x="62" y="42" font-size="19" font-weight="700" fill="#1E0B0C">Cake-Shop</text>
       <text x="598" y="42" text-anchor="end" font-size="16" font-weight="400" fill="#7A5E5A">↗</text>
-      <text x="32" y="92" font-size="14" font-weight="400" fill="#7A5E5A">Cake Fantasy full-stack bakery management platform with</text><text x="32" y="116" font-size="14" font-weight="400" fill="#7A5E5A">automated CI/CD.</text>
+      <text x="32" y="90" font-size="17" font-weight="400" fill="#7A5E5A">Cake Fantasy full-stack bakery management platform</text><text x="32" y="116" font-size="17" font-weight="400" fill="#7A5E5A">with automated CI/CD.</text>
       <rect x="32" y="164" width="12" height="12" rx="3" fill="#F1E05A"/>
       <text x="52" y="175" font-size="13" font-weight="400" fill="#1E0B0C">JavaScript</text>
     </g>
     <rect class="prj-sq" style="animation-delay:0.48s" x="496" y="31" width="11" height="11" rx="2.5" fill="#F7C6BF"/><rect class="prj-sq" style="animation-delay:0.56s" x="511" y="31" width="11" height="11" rx="2.5" fill="#F08A80"/><rect class="prj-sq" style="animation-delay:0.64s" x="526" y="31" width="11" height="11" rx="2.5" fill="#E1141A"/><rect class="prj-sq" style="animation-delay:0.72s" x="541" y="31" width="11" height="11" rx="2.5" fill="#9A0B10"/><rect class="prj-sq" style="animation-delay:0.80s" x="556" y="31" width="11" height="11" rx="2.5" fill="#9A0B10"/>
     
-      <g class="prj-pop" style="animation-delay:0.50s" transform="translate(532, 158)">
-        <rect width="66" height="24" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="33" y="16" text-anchor="middle" font-size="11.5" font-weight="400" fill="#7A5E5A">Vercel</text>
+      <g transform="translate(532, 158)">
+        <g class="prj-pop" style="animation-delay:0.50s">
+          <rect width="66" height="24" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+          <text x="33" y="16" text-anchor="middle" font-size="11.5" font-weight="400" fill="#7A5E5A">Vercel</text>
+        </g>
       </g>
     
-      <g class="prj-pop" style="animation-delay:0.58s" transform="translate(466, 158)">
-        <rect width="58" height="24" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="29" y="16" text-anchor="middle" font-size="11.5" font-weight="400" fill="#7A5E5A">CI/CD</text>
+      <g transform="translate(466, 158)">
+        <g class="prj-pop" style="animation-delay:0.58s">
+          <rect width="58" height="24" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+          <text x="29" y="16" text-anchor="middle" font-size="11.5" font-weight="400" fill="#7A5E5A">CI/CD</text>
+        </g>
       </g>
     
-      <g class="prj-pop" style="animation-delay:0.66s" transform="translate(370, 158)">
-        <rect width="88" height="24" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="44" y="16" text-anchor="middle" font-size="11.5" font-weight="400" fill="#7A5E5A">Fullstack</text>
+      <g transform="translate(370, 158)">
+        <g class="prj-pop" style="animation-delay:0.66s">
+          <rect width="88" height="24" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+          <text x="44" y="16" text-anchor="middle" font-size="11.5" font-weight="400" fill="#7A5E5A">Fullstack</text>
+        </g>
       </g>
     
   

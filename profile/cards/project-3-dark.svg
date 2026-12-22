@@ -23,16 +23,14 @@
     @media (prefers-reduced-motion: no-preference) {
       @keyframes prjSq {
         0%, 4%   { opacity: 0; transform: scale(0.3); }
-        14%, 82% { opacity: 1; transform: scale(1); }
-        90%, 100%{ opacity: 0; transform: scale(0.3); }
+        14%, 100%{ opacity: 1; transform: scale(1); }
       }
       @keyframes prjFade {
         0%, 4%   { opacity: 0; transform: translateY(6px); }
-        14%, 82% { opacity: 1; transform: translateY(0); }
-        90%, 100%{ opacity: 0; transform: translateY(6px); }
+        14%, 100%{ opacity: 1; transform: translateY(0); }
       }
-      .prj-sq { animation: prjSq 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
-      .prj-pop { animation: prjFade 12s ease-out infinite both; }
+      .prj-sq { animation: prjSq 12s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
+      .prj-pop { animation: prjFade 12s ease-out 1 both; }
     }
   
     @media (prefers-reduced-motion: reduce) {
@@ -48,25 +46,31 @@
       <g transform="translate(32, 26) scale(0.8333)"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" fill="none" stroke="#FF5A5E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" fill="none" stroke="#FF5A5E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
       <text x="62" y="42" font-size="19" font-weight="700" fill="#FBF3EC">food-fast-delivery</text>
       <text x="598" y="42" text-anchor="end" font-size="16" font-weight="400" fill="#A98F8B">↗</text>
-      <text x="32" y="92" font-size="14" font-weight="400" fill="#A98F8B">Fast food drone delivery microservices system built with MERN</text><text x="32" y="116" font-size="14" font-weight="400" fill="#A98F8B">and MoMo.</text>
+      <text x="32" y="90" font-size="17" font-weight="400" fill="#A98F8B">Fast food drone delivery microservices system built</text><text x="32" y="116" font-size="17" font-weight="400" fill="#A98F8B">with MERN and MoMo.</text>
       <rect x="32" y="164" width="12" height="12" rx="3" fill="#F1E05A"/>
       <text x="52" y="175" font-size="13" font-weight="400" fill="#FBF3EC">JavaScript</text>
     </g>
     <rect class="prj-sq" style="animation-delay:0.32s" x="496" y="31" width="11" height="11" rx="2.5" fill="#5A0D12"/><rect class="prj-sq" style="animation-delay:0.40s" x="511" y="31" width="11" height="11" rx="2.5" fill="#9A1218"/><rect class="prj-sq" style="animation-delay:0.48s" x="526" y="31" width="11" height="11" rx="2.5" fill="#E1141A"/><rect class="prj-sq" style="animation-delay:0.56s" x="541" y="31" width="11" height="11" rx="2.5" fill="#FF5A5E"/><rect class="prj-sq" style="animation-delay:0.64s" x="556" y="31" width="11" height="11" rx="2.5" fill="#FF5A5E"/>
     
-      <g class="prj-pop" style="animation-delay:0.36s" transform="translate(532, 158)">
-        <rect width="66" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="33" y="16" text-anchor="middle" font-size="11.5" font-weight="400" fill="#A98F8B">Docker</text>
+      <g transform="translate(532, 158)">
+        <g class="prj-pop" style="animation-delay:0.36s">
+          <rect width="66" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+          <text x="33" y="16" text-anchor="middle" font-size="11.5" font-weight="400" fill="#A98F8B">Docker</text>
+        </g>
       </g>
     
-      <g class="prj-pop" style="animation-delay:0.44s" transform="translate(472, 158)">
-        <rect width="52" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="26" y="16" text-anchor="middle" font-size="11.5" font-weight="400" fill="#A98F8B">MoMo</text>
+      <g transform="translate(472, 158)">
+        <g class="prj-pop" style="animation-delay:0.44s">
+          <rect width="52" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+          <text x="26" y="16" text-anchor="middle" font-size="11.5" font-weight="400" fill="#A98F8B">MoMo</text>
+        </g>
       </g>
     
-      <g class="prj-pop" style="animation-delay:0.52s" transform="translate(412, 158)">
-        <rect width="52" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="26" y="16" text-anchor="middle" font-size="11.5" font-weight="400" fill="#A98F8B">MERN</text>
+      <g transform="translate(412, 158)">
+        <g class="prj-pop" style="animation-delay:0.52s">
+          <rect width="52" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+          <text x="26" y="16" text-anchor="middle" font-size="11.5" font-weight="400" fill="#A98F8B">MERN</text>
+        </g>
       </g>
     
   
