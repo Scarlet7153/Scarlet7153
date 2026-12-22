@@ -1,0 +1,113 @@
+{
+  "username": "Scarlet7153",
+  "header": {
+    "name": "DUY TOAN",
+    "role": "Fullstack Developer · Spring Boot, NestJS, React & Next.js",
+    "location": "Ho Chi Minh City, Vietnam",
+    "avatar": "profile/avatar.jpg",
+    "avatarCrop": {
+      "left": 0.27,
+      "top": 0.165,
+      "size": 0.43,
+      "isolateHead": true,
+      "chinCutoff": 0.87,
+      "contrast": 1.15,
+      "brightness": 1.02
+    }
+  },
+  "about": [],
+  "stack": [
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "Spring Boot", "icon": "springboot" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "NestJS", "icon": "nestjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "C#", "icon": "csharp" },
+    { "name": "Dart", "icon": "dart" },
+    { "name": "Flutter", "icon": "flutter" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "Grocery-Shopping-App",
+      "url": "https://github.com/Scarlet7153/Grocery-Shopping-App",
+      "description": "Full-stack grocery shopping platform with Flutter mobile app and Java backend.",
+      "language": "Dart",
+      "languageColor": "#00B4AB",
+      "tags": ["Flutter", "Java", "Mobile"]
+    },
+    {
+      "name": "sgu-cnlthd26k2-nhom07",
+      "url": "https://github.com/Scarlet7153/sgu-cnlthd26k2-nhom07",
+      "description": "PCShop e-commerce microservices platform with Multi-Agent RAG PC Advisor.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["TypeScript", "Spring Boot", "AI"]
+    },
+    {
+      "name": "food-fast-delivery",
+      "url": "https://github.com/Scarlet7153/food-fast-delivery",
+      "description": "Fast food drone delivery microservices system built with MERN and MoMo.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["MERN", "MoMo", "Docker"]
+    },
+    {
+      "name": "Cake-Shop",
+      "url": "https://github.com/Scarlet7153/Cake-Shop",
+      "description": "Cake Fantasy full-stack bakery management platform with automated CI/CD.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["Fullstack", "CI/CD", "Vercel"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@scarlet.7153",
+      "url": "https://www.instagram.com/scarlet.7153/",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@Scarlet7153",
+      "url": "https://github.com/Scarlet7153",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "Set handle in config",
+      "url": "https://linkedin.com",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "voduytoansgu@gmail.com",
+      "url": "mailto:voduytoansgu@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "textSecondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "textSecondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

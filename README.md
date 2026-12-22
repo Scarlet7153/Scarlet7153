@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Scarlet7153/Scarlet7153** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img src="profile/cards/header-dark.svg" width="100%" alt="DUY TOAN — Fullstack Developer · Spring Boot, NestJS, React & Next.js"></picture></p>
 
-Here are some ideas to get you started:
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img src="profile/cards/stack-dark.svg" width="100%" alt="Tech stack"></picture></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" width="49%" alt="GitHub stats"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" width="49%" alt="Most used languages"></picture></p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" width="100%" alt="GitHub contribution streak"></picture></p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg"><img src="profile/cards/projects-heading-dark.svg" width="100%" alt="Projects"></picture></p>
+
+<p><a href="https://github.com/Scarlet7153/Grocery-Shopping-App"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img src="profile/cards/project-1-dark.svg" width="49%" alt="Grocery-Shopping-App: Full-stack grocery shopping platform with Flutter mobile app and Java backend."></picture></a> <a href="https://github.com/Scarlet7153/sgu-cnlthd26k2-nhom07"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img src="profile/cards/project-2-dark.svg" width="49%" alt="sgu-cnlthd26k2-nhom07: PCShop e-commerce microservices platform with Multi-Agent RAG PC Advisor."></picture></a></p>
+
+<p><a href="https://github.com/Scarlet7153/food-fast-delivery"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg"><img src="profile/cards/project-3-dark.svg" width="49%" alt="food-fast-delivery: Fast food drone delivery microservices system built with MERN and MoMo."></picture></a> <a href="https://github.com/Scarlet7153/Cake-Shop"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg"><img src="profile/cards/project-4-dark.svg" width="49%" alt="Cake-Shop: Cake Fantasy full-stack bakery management platform with automated CI/CD."></picture></a></p>
+
+<p><a href="https://www.instagram.com/scarlet.7153/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg"><img src="profile/cards/link-1-dark.svg" width="23%" alt="Instagram @scarlet.7153"></picture></a> <a href="https://github.com/Scarlet7153"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg"><img src="profile/cards/link-2-dark.svg" width="23%" alt="GitHub @Scarlet7153"></picture></a> <a href="https://linkedin.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg"><img src="profile/cards/link-3-dark.svg" width="23%" alt="LinkedIn Set handle in config"></picture></a> <a href="mailto:voduytoansgu@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg"><img src="profile/cards/link-4-dark.svg" width="23%" alt="Email voduytoansgu@gmail.com"></picture></a></p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-dark.svg" width="100%" alt="git push origin main — Everything up-to-date"></picture></p>
+
+</div>
