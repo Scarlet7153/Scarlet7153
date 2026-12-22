@@ -340,34 +340,28 @@ export async function renderHeaderCard({ config, avatarGrid, mode, palette, font
       @keyframes hdrAvPop {
         0%, 3%   { opacity: 0; transform: scale(0.35); }
         11%      { opacity: 1; transform: scale(1.06); }
-        16%, 82% { opacity: 1; transform: scale(1); }
-        90%, 100%{ opacity: 0; transform: scale(0.35); }
+        16%, 100%{ opacity: 1; transform: scale(1); }
       }
       @keyframes hdrAvEmpty {
         0%, 3%   { opacity: 0; }
-        12%, 82% { opacity: 0.72; }
-        90%, 100%{ opacity: 0; }
+        12%, 100%{ opacity: 0.72; }
       }
       @keyframes hdrBgLv1 {
         0%, 16%  { fill: ${palette.squares[1]}; opacity: 0.9; }
-        24%, 82% { fill: ${palette.squares[0]}; opacity: 0.75; }
-        90%, 100%{ fill: ${palette.squares[1]}; opacity: 0.9; }
+        24%, 100%{ fill: ${palette.squares[0]}; opacity: 0.75; }
       }
       @keyframes hdrBgLv2 {
         0%, 16%  { fill: ${palette.squares[2]}; opacity: 0.95; }
-        24%, 82% { fill: ${palette.squares[0]}; opacity: 0.75; }
-        90%, 100%{ fill: ${palette.squares[2]}; opacity: 0.95; }
+        24%, 100%{ fill: ${palette.squares[0]}; opacity: 0.75; }
       }
       @keyframes hdrBgLv3 {
         0%, 16%  { fill: ${palette.squares[3]}; opacity: 0.95; }
-        24%, 82% { fill: ${palette.squares[0]}; opacity: 0.75; }
-        90%, 100%{ fill: ${palette.squares[3]}; opacity: 0.95; }
+        24%, 100%{ fill: ${palette.squares[0]}; opacity: 0.75; }
       }
       @keyframes hdrNameLit {
         0%, 10%  { fill: ${palette.squares[1]}; opacity: 0.65; transform: scale(0.86); }
         18%      { fill: ${palette.squares[4]}; opacity: 1; transform: scale(1.1); }
-        23%, 82% { fill: ${palette.squares[4]}; opacity: 1; transform: scale(1); }
-        90%, 100%{ fill: ${palette.squares[1]}; opacity: 0.65; transform: scale(0.86); }
+        23%, 100%{ fill: ${palette.squares[4]}; opacity: 1; transform: scale(1); }
       }
       @keyframes hdrSweep {
         0%, 26%  { opacity: 0; transform: translateX(-220px); }
@@ -375,12 +369,12 @@ export async function renderHeaderCard({ config, avatarGrid, mode, palette, font
         45%      { opacity: 0.55; }
         48%, 100%{ opacity: 0; transform: translateX(${gridTotalW + 220}px); }
       }
-      .av-sq { animation: hdrAvPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
-      .av-empty { animation: hdrAvEmpty 12s ease-in-out infinite both; }
-      .bg-lv1 { animation: hdrBgLv1 12s ease-in-out infinite both; }
-      .bg-lv2 { animation: hdrBgLv2 12s ease-in-out infinite both; }
-      .bg-lv3 { animation: hdrBgLv3 12s ease-in-out infinite both; }
-      .name-sq { animation: hdrNameLit 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
+      .av-sq { animation: hdrAvPop 12s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
+      .av-empty { animation: hdrAvEmpty 12s ease-in-out 1 both; }
+      .bg-lv1 { animation: hdrBgLv1 12s ease-in-out 1 both; }
+      .bg-lv2 { animation: hdrBgLv2 12s ease-in-out 1 both; }
+      .bg-lv3 { animation: hdrBgLv3 12s ease-in-out 1 both; }
+      .name-sq { animation: hdrNameLit 12s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
       .sweep-band { animation: hdrSweep 12s ease-in-out infinite both; }
     }
   `;
@@ -499,16 +493,14 @@ export async function renderAboutCard({ config, mode, palette, fontsDir }) {
     @media (prefers-reduced-motion: no-preference) {
       @keyframes abtLineDraw {
         0%, 4%   { stroke-dashoffset: ${lineLen}; opacity: 0.3; }
-        18%, 82% { stroke-dashoffset: 0; opacity: 1; }
-        90%, 100%{ stroke-dashoffset: ${lineLen}; opacity: 0.3; }
+        18%, 100%{ stroke-dashoffset: 0; opacity: 1; }
       }
       @keyframes abtRowPop {
         0%, 4%   { opacity: 0; transform: translateX(-10px); }
-        11%, 82% { opacity: 1; transform: translateX(0); }
-        90%, 100%{ opacity: 0; transform: translateX(-10px); }
+        11%, 100%{ opacity: 1; transform: translateX(0); }
       }
-      .abt-line { animation: abtLineDraw 12s ease-in-out infinite both; }
-      .abt-row { animation: abtRowPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
+      .abt-line { animation: abtLineDraw 12s ease-in-out 1 both; }
+      .abt-row { animation: abtRowPop 12s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
     }
   `;
 
@@ -595,10 +587,9 @@ export async function renderStackCard({ config, mode, palette, fontsDir }) {
       @keyframes stkFlip {
         0%, 4%   { opacity: 0; transform: scaleX(0.05) scaleY(0.92); }
         11%      { opacity: 1; transform: scaleX(1.04) scaleY(1); }
-        15%, 82% { opacity: 1; transform: scaleX(1) scaleY(1); }
-        90%, 100%{ opacity: 0; transform: scaleX(0.05) scaleY(0.92); }
+        15%, 100%{ opacity: 1; transform: scaleX(1) scaleY(1); }
       }
-      .stk-tile { animation: stkFlip 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
+      .stk-tile { animation: stkFlip 12s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
     }
   `;
 
@@ -633,14 +624,14 @@ export async function renderStatsCard({ data, mode, palette, fontsDir }) {
     { label: 'Commits', value: s.commits || 0 },
     { label: 'PRs', value: s.pullRequests || 0 },
     { label: 'Issues', value: s.issues || 0 },
-    { label: 'Stars', value: s.stars || 0 },
+    ...((s.stars || 0) > 0 ? [{ label: 'Stars', value: s.stars || 0 }] : []),
     { label: 'Repos', value: s.repos || 0 },
   ];
 
   const heading = 'STATS';
-  const followersTxt = `${formatNumber(s.followers || 0)} followers`;
+  const periodTxt = 'all-time';
   const textCollector = {
-    regular: followersTxt + items.map((i) => i.label).join(''),
+    regular: periodTxt + items.map((i) => i.label).join(''),
     bold: heading + items.map((i) => formatNumber(i.value)).join(''),
   };
   const badgeSvg = isSample ? renderSampleBadge(palette, width - 32, 22, textCollector) : '';
@@ -649,11 +640,12 @@ export async function renderStatsCard({ data, mode, palette, fontsDir }) {
   const maxBlocks = 12;
   const maxRef = Math.max(500, ...items.map((i) => i.value)) * 1.25;
   const baselineY = 326;
-  const blockW = 62;
+  const blockW = items.length <= 4 ? 68 : 62;
   const blockH = 14;
   const blockGap = 4;
-  const colStep = 108;
-  const startX = 68;
+  const colStep = items.length <= 4 ? 124 : 108;
+  const totalColsWidth = (items.length - 1) * colStep + blockW;
+  const startX = Math.round((width - totalColsWidth) / 2);
 
   let towersMarkup = '';
   items.forEach((item, colIdx) => {
@@ -696,16 +688,14 @@ export async function renderStatsCard({ data, mode, palette, fontsDir }) {
       @keyframes stsDrop {
         0%, 4%   { opacity: 0; transform: translateY(-28px); }
         11%      { opacity: 1; transform: translateY(2px); }
-        15%, 82% { opacity: 1; transform: translateY(0); }
-        90%, 100%{ opacity: 0; transform: translateY(-14px); }
+        15%, 100%{ opacity: 1; transform: translateY(0); }
       }
       @keyframes stsNum {
         0%, 4%   { opacity: 0; transform: translateY(-8px); }
-        12%, 82% { opacity: 1; transform: translateY(0); }
-        90%, 100%{ opacity: 0; transform: translateY(-8px); }
+        12%, 100%{ opacity: 1; transform: translateY(0); }
       }
-      .sts-blk { animation: stsDrop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
-      .sts-num { animation: stsNum 12s ease-out infinite both; }
+      .sts-blk { animation: stsDrop 12s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
+      .sts-num { animation: stsNum 12s ease-out 1 both; }
     }
   `;
 
@@ -713,7 +703,7 @@ export async function renderStatsCard({ data, mode, palette, fontsDir }) {
     <g>
       <rect x="32" y="26" width="12" height="12" rx="3" fill="${palette.squares[4]}"/>
       <text x="54" y="37" font-size="14" font-weight="700" letter-spacing="1.5" fill="${palette.text}">${heading}</text>
-      ${isSample ? badgeSvg : `<text x="${width - 32}" y="37" text-anchor="end" font-size="12" font-weight="400" fill="${palette.textSecondary}">${escapeXml(followersTxt)}</text>`}
+      ${isSample ? badgeSvg : `<text x="${width - 32}" y="37" text-anchor="end" font-size="12" font-weight="400" fill="${palette.textSecondary}">${escapeXml(periodTxt)}</text>`}
     </g>
     <line x1="32" y1="58" x2="${width - 32}" y2="58" stroke="${palette.border}" stroke-width="1"/>
     ${towersMarkup}
@@ -805,16 +795,14 @@ export async function renderLanguagesCard({ data, mode, palette, fontsDir }) {
       @keyframes lngPop {
         0%, 3%   { opacity: 0; transform: scale(0.3); }
         9%       { opacity: 1; transform: scale(1.08); }
-        13%, 82% { opacity: 1; transform: scale(1); }
-        90%, 100%{ opacity: 0; transform: scale(0.3); }
+        13%, 100%{ opacity: 1; transform: scale(1); }
       }
       @keyframes lngLeg {
         0%, 4%   { opacity: 0; transform: translateX(8px); }
-        12%, 82% { opacity: 1; transform: translateX(0); }
-        90%, 100%{ opacity: 0; transform: translateX(8px); }
+        12%, 100%{ opacity: 1; transform: translateX(0); }
       }
-      .lng-sq { animation: lngPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
-      .lng-leg { animation: lngLeg 12s ease-out infinite both; }
+      .lng-sq { animation: lngPop 12s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
+      .lng-leg { animation: lngLeg 12s ease-out 1 both; }
     }
   `;
 
@@ -857,7 +845,7 @@ export async function renderStreakCard({ data, mode, palette, fontsDir }) {
   const totalValue = formatNumber(streak.totalContributions);
   const totalDateStr =
     streak.firstDate && streak.lastDate
-      ? `${formatDateCompact(streak.firstDate)} – ${formatDateShort(streak.lastDate)}`
+      ? `${formatDateShort(streak.firstDate)} – ${formatDateShort(streak.lastDate)}`
       : 'Past year';
   const curValue = `${streak.currentStreak} ${streak.currentStreak === 1 ? 'day' : 'days'}`;
   const curDateStr =
@@ -952,8 +940,8 @@ export async function renderStreakCard({ data, mode, palette, fontsDir }) {
     .join('');
 
   // Right stats column
-  const panelX = 972;
-  const panelW = 272;
+  const panelX = 968;
+  const panelW = 276;
   const statCards = [
     { label: totalLabel, value: totalValue, dates: totalDateStr, accent: false },
     { label: currentLabel, value: curValue, dates: curDateStr, accent: false },
@@ -970,7 +958,7 @@ export async function renderStreakCard({ data, mode, palette, fontsDir }) {
         <rect width="${panelW}" height="64" rx="10" fill="${palette.squares[0]}" stroke="${borderCol}" stroke-width="1"/>
         <text x="16" y="23" font-size="11" font-weight="400" fill="${palette.textSecondary}">${escapeXml(card.label)}</text>
         <text x="16" y="47" font-size="18" font-weight="700" fill="${valCol}">${escapeXml(card.value)}</text>
-        <text x="${panelW - 14}" y="46" text-anchor="end" font-size="10.5" font-weight="400" fill="${palette.textSecondary}">${escapeXml(card.dates)}</text>
+        <text x="${panelW - 14}" y="46" text-anchor="end" font-size="10" font-weight="400" fill="${palette.textSecondary}">${escapeXml(card.dates)}</text>
       </g>
     `;
   });
@@ -983,17 +971,15 @@ export async function renderStreakCard({ data, mode, palette, fontsDir }) {
     @media (prefers-reduced-motion: no-preference) {
       @keyframes strPop {
         0%, 2%   { opacity: 0; transform: scale(0.35); }
-        10%, 82% { opacity: 1; transform: scale(1); }
-        90%, 100%{ opacity: 0; transform: scale(0.35); }
+        10%, 100%{ opacity: 1; transform: scale(1); }
       }
       @keyframes strHit {
         0%, 10%  { opacity: 0; transform: scale(0.4); }
         16%      { opacity: 1; transform: scale(1.22); }
-        22%, 82% { opacity: 1; transform: scale(1); }
-        90%, 100%{ opacity: 0; transform: scale(0.4); }
+        22%, 100%{ opacity: 1; transform: scale(1); }
       }
-      .str-sq { animation: strPop 13s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
-      .str-hit { animation: strHit 13s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
+      .str-sq { animation: strPop 13s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
+      .str-hit { animation: strHit 13s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
     }
   `;
 
@@ -1075,7 +1061,7 @@ export async function renderProjectCard({ project, index, palette, fontsDir }) {
   const width = 630;
   const height = 216;
   const name = truncateText(project.name, 30);
-  const descLines = wrapText(project.description, 62, 2);
+  const descLines = wrapText(project.description, 54, 2);
   const lang = truncateText(project.language || 'Code', 16);
   const tags = (project.tags || []).slice(0, 3).map((t) => truncateText(t, 12));
   const arrow = '↗';
@@ -1102,9 +1088,11 @@ export async function renderProjectCard({ project, index, palette, fontsDir }) {
     tagX -= tw;
     const delay = (index * 0.14 + (tags.length - i) * 0.08).toFixed(2);
     tagsSvg += `
-      <g class="prj-pop" style="animation-delay:${delay}s" transform="translate(${tagX}, 158)">
-        <rect width="${tw}" height="24" rx="6" fill="${palette.squares[0]}" stroke="${palette.border}" stroke-width="1"/>
-        <text x="${tw / 2}" y="16" text-anchor="middle" font-size="11.5" font-weight="400" fill="${palette.textSecondary}">${escapeXml(tag)}</text>
+      <g transform="translate(${tagX}, 158)">
+        <g class="prj-pop" style="animation-delay:${delay}s">
+          <rect width="${tw}" height="24" rx="6" fill="${palette.squares[0]}" stroke="${palette.border}" stroke-width="1"/>
+          <text x="${tw / 2}" y="16" text-anchor="middle" font-size="11.5" font-weight="400" fill="${palette.textSecondary}">${escapeXml(tag)}</text>
+        </g>
       </g>
     `;
     tagX -= 8;
@@ -1113,7 +1101,7 @@ export async function renderProjectCard({ project, index, palette, fontsDir }) {
   const descSvg = descLines
     .map(
       (line, lIdx) =>
-        `<text x="32" y="${92 + lIdx * 24}" font-size="14" font-weight="400" fill="${palette.textSecondary}">${escapeXml(line)}</text>`
+        `<text x="32" y="${90 + lIdx * 26}" font-size="17" font-weight="400" fill="${palette.textSecondary}">${escapeXml(line)}</text>`
     )
     .join('');
 
@@ -1122,16 +1110,14 @@ export async function renderProjectCard({ project, index, palette, fontsDir }) {
     @media (prefers-reduced-motion: no-preference) {
       @keyframes prjSq {
         0%, 4%   { opacity: 0; transform: scale(0.3); }
-        14%, 82% { opacity: 1; transform: scale(1); }
-        90%, 100%{ opacity: 0; transform: scale(0.3); }
+        14%, 100%{ opacity: 1; transform: scale(1); }
       }
       @keyframes prjFade {
         0%, 4%   { opacity: 0; transform: translateY(6px); }
-        14%, 82% { opacity: 1; transform: translateY(0); }
-        90%, 100%{ opacity: 0; transform: translateY(6px); }
+        14%, 100%{ opacity: 1; transform: translateY(0); }
       }
-      .prj-sq { animation: prjSq 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
-      .prj-pop { animation: prjFade 12s ease-out infinite both; }
+      .prj-sq { animation: prjSq 12s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
+      .prj-pop { animation: prjFade 12s ease-out 1 both; }
     }
   `;
 
@@ -1186,17 +1172,15 @@ export async function renderLinkCard({ link, index, palette, fontsDir }) {
     @media (prefers-reduced-motion: no-preference) {
       @keyframes lnkPop {
         0%, 4%   { opacity: 0; transform: scale(0.5); }
-        14%, 82% { opacity: 1; transform: scale(1); }
-        90%, 100%{ opacity: 0; transform: scale(0.5); }
+        14%, 100%{ opacity: 1; transform: scale(1); }
       }
       @keyframes lnkBody {
         0%, 4%   { opacity: 0; transform: translateX(-6px); }
-        14%, 82% { opacity: 1; transform: translateX(0); }
-        90%, 100%{ opacity: 0; transform: translateX(-6px); }
+        14%, 100%{ opacity: 1; transform: translateX(0); }
       }
-      .lnk-sq { animation: lnkPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
-      .lnk-tile { animation: lnkPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
-      .lnk-txt { animation: lnkBody 12s ease-out infinite both; }
+      .lnk-sq { animation: lnkPop 12s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
+      .lnk-tile { animation: lnkPop 12s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
+      .lnk-txt { animation: lnkBody 12s ease-out 1 both; }
     }
   `;
 
@@ -1261,16 +1245,14 @@ export async function renderFooterCard({ palette, fontsDir }) {
     @media (prefers-reduced-motion: no-preference) {
       @keyframes ftrFill {
         0%, 4%   { opacity: 0; transform: scale(0.4); }
-        10%, 82% { opacity: 1; transform: scale(1); }
-        90%, 100%{ opacity: 0; transform: scale(0.4); }
+        10%, 100%{ opacity: 1; transform: scale(1); }
       }
       @keyframes ftrDone {
         0%, 17%  { opacity: 0; transform: translateY(4px); }
-        23%, 82% { opacity: 1; transform: translateY(0); }
-        90%, 100%{ opacity: 0; transform: translateY(4px); }
+        23%, 100%{ opacity: 1; transform: translateY(0); }
       }
-      .ftr-fill { animation: ftrFill 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
-      .ftr-done { animation: ftrDone 12s ease-out infinite both; }
+      .ftr-fill { animation: ftrFill 12s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
+      .ftr-done { animation: ftrDone 12s ease-out 1 both; }
     }
   `;
 

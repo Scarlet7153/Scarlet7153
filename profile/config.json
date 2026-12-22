@@ -16,6 +16,8 @@
     }
   },
   "about": [],
+  "excludeLanguages": ["Jupyter Notebook"],
+  "excludeRepos": [],
   "stack": [
     { "name": "Java", "icon": "openjdk" },
     { "name": "Spring Boot", "icon": "springboot" },
@@ -44,7 +46,7 @@
       "tags": ["Flutter", "Java", "Mobile"]
     },
     {
-      "name": "sgu-cnlthd26k2-nhom07",
+      "name": "PCShop",
       "url": "https://github.com/Scarlet7153/sgu-cnlthd26k2-nhom07",
       "description": "PCShop e-commerce microservices platform with Multi-Agent RAG PC Advisor.",
       "language": "TypeScript",
@@ -83,8 +85,8 @@
     },
     {
       "label": "LinkedIn",
-      "handle": "in/duy-toan-vo",
-      "url": "https://www.linkedin.com/in/duy-to%C3%A0n-v%C3%B5-b5b128458/",
+      "handle": "in/scarlet7153",
+      "url": "https://www.linkedin.com/in/scarlet7153",
       "icon": "linkedin"
     },
     {

@@ -149,12 +149,28 @@ async function main() {
   const repoNodes = user.repositories?.nodes ?? [];
   const totalStars = repoNodes.reduce((sum, repo) => sum + (repo.stargazerCount || 0), 0);
 
+  const excludeRepos = new Set(
+    (config.excludeRepos || [])
+      .map((r) => String(r).trim().toLowerCase())
+      .filter(Boolean)
+  );
+  const excludeLanguages = new Set(
+    (config.excludeLanguages || [])
+      .map((l) => String(l).trim().toLowerCase())
+      .filter(Boolean)
+  );
+
   const langMap = new Map();
   for (const repo of repoNodes) {
+    const repoName = String(repo.name || '').trim().toLowerCase();
+    const repoFull = `${login}/${repo.name || ''}`.trim().toLowerCase();
+    if (excludeRepos.has(repoName) || excludeRepos.has(repoFull)) continue;
+
     for (const edge of repo.languages?.edges ?? []) {
       const name = edge.node?.name;
       const size = edge.size || 0;
       if (!name || size <= 0) continue;
+      if (excludeLanguages.has(name.toLowerCase())) continue;
       const prev = langMap.get(name) || { name, size: 0, color: edge.node?.color || '#888888' };
       prev.size += size;
       langMap.set(name, prev);
