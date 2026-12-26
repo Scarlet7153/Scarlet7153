@@ -93,20 +93,20 @@
         
           <rect class="str-sq" style="animation-delay:0.828s" x="934.0" y="170.0" width="13.5" height="13.5" rx="3" fill="#5A0D12"/>
           <rect class="str-hit" style="animation-delay:1.950s" x="934.0" y="170.0" width="13.5" height="13.5" rx="3" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="0.9"/>
-        <rect class="str-sq" style="animation-delay:0.840s" x="934.0" y="186.5" width="13.5" height="13.5" rx="3" fill="#24100F"/>
+        <rect class="str-sq" style="animation-delay:0.840s" x="934.0" y="186.5" width="13.5" height="13.5" rx="3" fill="#24100F"/><rect class="str-sq" style="animation-delay:0.852s" x="934.0" y="203.0" width="13.5" height="13.5" rx="3" fill="#24100F"/>
     
       <g transform="translate(968, 74)">
         <rect width="276" height="64" rx="10" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
         <text x="16" y="23" font-size="11" font-weight="400" fill="#A98F8B">Total contributions</text>
         <text x="16" y="47" font-size="18" font-weight="700" fill="#FBF3EC">1,079</text>
-        <text x="262" y="46" text-anchor="end" font-size="10" font-weight="400" fill="#A98F8B">Dec 21, 2025 – Dec 25, 2026</text>
+        <text x="262" y="46" text-anchor="end" font-size="10" font-weight="400" fill="#A98F8B">Dec 21, 2025 – Dec 26, 2026</text>
       </g>
     
       <g transform="translate(968, 148)">
         <rect width="276" height="64" rx="10" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
         <text x="16" y="23" font-size="11" font-weight="400" fill="#A98F8B">Current streak</text>
-        <text x="16" y="47" font-size="18" font-weight="700" fill="#FBF3EC">13 days</text>
-        <text x="262" y="46" text-anchor="end" font-size="10" font-weight="400" fill="#A98F8B">Dec 12 – Dec 24</text>
+        <text x="16" y="47" font-size="18" font-weight="700" fill="#FBF3EC">0 days</text>
+        <text x="262" y="46" text-anchor="end" font-size="10" font-weight="400" fill="#A98F8B">No active streak</text>
       </g>
     
       <g transform="translate(968, 222)">
